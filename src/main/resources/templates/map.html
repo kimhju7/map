@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>위험도 지도 서비스</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/ol/dist/ol.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol/dist/ol.css">
+    <link rel = "stylesheet" href="/css/style.css">
+</head>
+<body>
+<!-- 고정 메뉴바 -->
+<div id="menuBar">
+    <div class="menu-header">
+        <img src="/img/logo3.png" id="logo">
+    </div>
+
+    <div class="menu-icons">
+
+        <div class="menu-item" data-menu="marker">
+            <img src="/img/다운로드1.jpg" class="menu-icon">
+            <span class="menu-text">마커</span>
+        </div>
+
+        <div class="menu-item" data-menu="search">
+            <img src="/img/logo.png" class="menu-icon">
+            <span class="menu-text">검색</span>
+        </div>
+
+        <div class="menu-item" data-menu="layer">
+            <img src="/img/logo2.png" class="menu-icon">
+            <span class="menu-text">레이어</span>
+        </div>
+
+    </div>
+</div>
+
+<!-- 슬라이드 패널 (메뉴 내용) -->
+<div id="sidePanel">
+    <div id="panelContent">
+        <p>메뉴를 선택하세요.</p>
+    </div>
+</div>
+
+<!-- 토글 버튼 (사이드바 바깥) -->
+<div id="toggleBtn">▶</div>
+
+
+<!-- 지도 -->
+<div id="map" style="width:100%; height:100vh;"></div>
+
+<!-- 인증키 -->
+<script>
+    const VWORLD_KEY = " 88D8216B-D2D1-3612-9E2C-DCA234D963AC";
+</script>
+<script src="/js/map.js"></script>
+
+</body>
+</html>
